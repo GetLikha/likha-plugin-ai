@@ -1,6 +1,6 @@
 {
   "name": "@getlikha/likha-plugin-ai",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Zero-cost-first Chrome Built-in AI (Gemini Nano) & BYOK (ChatGPT, Claude, Gemini, Ollama) connector for Likha Web.",
   "type": "module",
   "main": "src/index.ts",
